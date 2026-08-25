@@ -1,0 +1,7 @@
+C:\Users\leoma\source\repos\NumberGuessingGame\bin\Debug\NumberGuessingGame.exe.config
+C:\Users\leoma\source\repos\NumberGuessingGame\bin\Debug\NumberGuessingGame.exe
+C:\Users\leoma\source\repos\NumberGuessingGame\bin\Debug\NumberGuessingGame.pdb
+C:\Users\leoma\source\repos\NumberGuessingGame\obj\Debug\NumberGuessingGame.csproj.AssemblyReference.cache
+C:\Users\leoma\source\repos\NumberGuessingGame\obj\Debug\NumberGuessingGame.csproj.CoreCompileInputs.cache
+C:\Users\leoma\source\repos\NumberGuessingGame\obj\Debug\NumberGuessingGame.exe
+C:\Users\leoma\source\repos\NumberGuessingGame\obj\Debug\NumberGuessingGame.pdb
